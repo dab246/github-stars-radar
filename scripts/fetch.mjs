@@ -43,6 +43,7 @@ const CATEGORIES = [
   { id: 'ai-agents', label: 'AI agents', topics: ['ai-agent', 'ai-agents', 'agents', 'agentic-ai', 'multi-agent', 'claude-code'] },
   { id: 'mobile', label: 'Mobile', topics: ['android', 'ios', 'flutter', 'react-native', 'swiftui', 'jetpack-compose'] },
   { id: 'web', label: 'Web', topics: ['react', 'nextjs', 'vue', 'svelte', 'frontend', 'tailwindcss', 'web'] },
+  { id: 'devops', label: 'DevOps', topics: ['devops', 'kubernetes', 'terraform', 'docker'] },
 ];
 
 // [id, GitHub linguist name, github.com/trending slug]

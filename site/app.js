@@ -20,7 +20,7 @@
       periods: { day: 'Today', week: 'Week', month: 'Month', year: 'Year', all: 'All time' },
       categories: {
         all: 'All', 'ai-skills': 'AI dev skills', 'ai-tools': 'AI tools', 'ai-agents': 'AI agents', mobile: 'Mobile',
-        web: 'Web', lang: 'Languages', saved: 'Saved',
+         web: 'Web', devops: 'DevOps', lang: 'Languages', saved: 'Saved',
       },
       colRepo: 'Repository',
       colDesc: 'What it does',
@@ -65,7 +65,7 @@
       periods: { day: 'Hôm nay', week: 'Tuần', month: 'Tháng', year: 'Năm', all: 'Mọi thời đại' },
       categories: {
         all: 'Tất cả', 'ai-skills': 'Skill AI cho dev', 'ai-tools': 'Công cụ AI', 'ai-agents': 'AI Agent',
-        mobile: 'Mobile', web: 'Web', lang: 'Ngôn ngữ', saved: 'Đã lưu',
+        mobile: 'Mobile', web: 'Web', devops: 'DevOps', lang: 'Ngôn ngữ', saved: 'Đã lưu',
       },
       colRepo: 'Repository',
       colDesc: 'Dùng để làm gì',
